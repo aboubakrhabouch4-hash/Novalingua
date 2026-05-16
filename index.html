@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaLingua | Language Learning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#home">
+        <span class="badge">N</span>
+        NovaLingua
+      </a>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#chat">Chat</a>
+        <a href="#profile">Profile</a>
+      </nav>
+      <div class="topbar-actions">
+        <button class="mode-toggle" id="modeToggle" aria-label="Toggle theme">🌙</button>
+        <button class="btn btn-primary" id="openLoginBtn">Login</button>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">Next-level language mastery</p>
+          <h1>Learn English, French, Spanish, Arabic in a premium experience.</h1>
+          <p class="hero-text">Interactive lessons, audio pronunciation, quizzes, streak rewards, and AI practice — all in one futuristic learning app.</p>
+          <div class="hero-cta">
+            <button class="btn btn-primary" id="startBtn">Start free trial</button>
+            <button class="btn btn-secondary" id="discoverBtn">Explore features</button>
+          </div>
+          <div class="stat-grid">
+            <div>
+              <strong>12,400+</strong>
+              <span>Active learners</span>
+            </div>
+            <div>
+              <strong>4</strong>
+              <span>Languages</span>
+            </div>
+            <div>
+              <strong>98%</strong>
+              <span>Skill retention</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="device-card">
+            <div class="app-preview">
+              <div class="preview-header">
+                <span>Daily streak</span>
+                <strong>7 days</strong>
+              </div>
+              <div class="preview-body">
+                <div class="lesson-card">
+                  <div>
+                    <span>Course</span>
+                    <h3>French Basics</h3>
+                  </div>
+                  <button class="micro-btn">Play</button>
+                </div>
+                <div class="progress-pill">
+                  <span>XP</span>
+                  <strong>1,820</strong>
+                </div>
+                <div class="preview-metrics">
+                  <div>
+                    <span>Lessons</span>
+                    <strong>14/20</strong>
+                  </div>
+                  <div>
+                    <span>Level</span>
+                    <strong>8</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="feature-shelf" id="courses">
+        <div class="section-intro">
+          <p class="eyebrow">Language Tracks</p>
+          <h2>Courses for all levels, perfect for modern learners.</h2>
+        </div>
+        <div class="course-grid">
+          <article class="course-card glow-card">
+            <span class="course-label">English</span>
+            <h3>Professional fluency track</h3>
+            <p>Learn daily conversation, grammar and pronunciation with AI practice.</p>
+            <div class="course-meta">
+              <span>32 lessons</span>
+              <span>Audio + flashcards</span>
+            </div>
+          </article>
+          <article class="course-card glow-card">
+            <span class="course-label">French</span>
+            <h3>Expressive speaking path</h3>
+            <p>Interactive dialogues, pronunciation drills and cultural notes.</p>
+            <div class="course-meta">
+              <span>28 lessons</span>
+              <span>Live review</span>
+            </div>
+          </article>
+          <article class="course-card glow-card">
+            <span class="course-label">Spanish</span>
+            <h3>Everyday conversation flow</h3>
+            <p>Fast practice with vocabulary flashcards and quick quizzes.</p>
+            <div class="course-meta">
+              <span>30 lessons</span>
+              <span>Streak rewards</span>
+            </div>
+          </article>
+          <article class="course-card glow-card">
+            <span class="course-label">Arabic</span>
+            <h3>Modern Arabic essentials</h3>
+            <p>Script, phrases, listening drills and cultural confidence.</p>
+            <div class="course-meta">
+              <span>26 lessons</span>
+              <span>AI chatbot</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="dashboard-panel" id="dashboard">
+        <div class="dashboard-header">
+          <div>
+            <p class="eyebrow">Your path</p>
+            <h2>Personalized progress dashboard</h2>
+          </div>
+          <div class="dashboard-pill">Premium experience</div>
+        </div>
+        <div class="dashboard-grid">
+          <article class="stats-card">
+            <h3>Current streak</h3>
+            <strong id="streakValue">0</strong>
+            <p>Keep your run alive and earn daily streak rewards.</p>
+          </article>
+          <article class="stats-card">
+            <h3>XP</h3>
+            <strong id="xpValue">0</strong>
+            <p>Earn points from lessons, quizzes, flashcards and AI practice.</p>
+          </article>
+          <article class="stats-card">
+            <h3>Level</h3>
+            <strong id="levelValue">1</strong>
+            <p>Advance through levels designed for fast confidence.</p>
+          </article>
+          <article class="stats-card">
+            <h3>Completed courses</h3>
+            <strong id="completedCourses">0</strong>
+            <p>Finish courses to unlock certificates and achievements.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="lesson-section" id="lessons">
+        <div class="section-intro">
+          <p class="eyebrow">Interactive lessons</p>
+          <h2>Practice with audio, flashcards, and quizzes</h2>
+        </div>
+        <div class="lesson-cards">
+          <article class="lesson-card">
+            <div>
+              <strong>Lesson 1</strong>
+              <h3>Travel conversation</h3>
+            </div>
+            <div class="lesson-actions">
+              <button class="micro-btn" data-action="audio" data-sentence="Good morning">🔊</button>
+              <button class="micro-btn" data-action="pronounce" data-sentence="Good morning">Pronounce</button>
+            </div>
+          </article>
+          <article class="lesson-card">
+            <div>
+              <strong>Lesson 2</strong>
+              <h3>Essential vocabulary</h3>
+            </div>
+            <div class="lesson-actions">
+              <button class="micro-btn" data-action="audio" data-sentence="Bonjour">🔊</button>
+              <button class="micro-btn" data-action="pronounce" data-sentence="Bonjour">Pronounce</button>
+            </div>
+          </article>
+          <article class="lesson-card">
+            <div>
+              <strong>Lesson 3</strong>
+              <h3>Quiz challenge</h3>
+            </div>
+            <div class="lesson-actions">
+              <button class="micro-btn" id="takeQuizBtn">Start quiz</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="flashcards-section" id="flashcards">
+        <div class="section-intro">
+          <p class="eyebrow">Vocabulary flashcards</p>
+          <h2>Review words with pronunciation and recall practice.</h2>
+        </div>
+        <div class="flashcard-row">
+          <div class="flashcard" data-word="Bonjour">
+            <div class="flashcard-front">
+              <strong>Bonjour</strong>
+              <span>Hello</span>
+            </div>
+            <div class="flashcard-back">
+              <p>French greeting</p>
+            </div>
+          </div>
+          <div class="flashcard" data-word="Gracias">
+            <div class="flashcard-front">
+              <strong>Gracias</strong>
+              <span>Thank you</span>
+            </div>
+            <div class="flashcard-back">
+              <p>Spanish appreciation</p>
+            </div>
+          </div>
+          <div class="flashcard" data-word="مرحبا">
+            <div class="flashcard-front">
+              <strong>مرحبا</strong>
+              <span>Hello</span>
+            </div>
+            <div class="flashcard-back">
+              <p>Arabic greeting</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="chat-section" id="chat">
+        <div class="section-intro">
+          <p class="eyebrow">AI language coach</p>
+          <h2>Practice conversation with a smart assistant.</h2>
+        </div>
+        <div class="chat-panel">
+          <div class="chat-feed" id="chatFeed"></div>
+          <div class="chat-input-row">
+            <input id="chatInput" type="text" placeholder="Ask me to practice a sentence..." />
+            <button class="btn btn-primary" id="sendChatBtn">Send</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="leaderboard-section" id="leaderboard">
+        <div class="section-intro">
+          <p class="eyebrow">Leaderboard</p>
+          <h2>Friendly competition keeps motivation high.</h2>
+        </div>
+        <div class="leaderboard-card">
+          <div class="leaderboard-row header-row">
+            <span>Rank</span><span>Name</span><span>XP</span>
+          </div>
+          <div class="leaderboard-row"><span>1</span><span>Amira</span><span>4,920</span></div>
+          <div class="leaderboard-row"><span>2</span><span>Luca</span><span>4,080</span></div>
+          <div class="leaderboard-row"><span>3</span><span>Sofia</span><span>3,760</span></div>
+          <div class="leaderboard-row"><span>4</span><span>Omar</span><span>3,450</span></div>
+        </div>
+      </section>
+
+      <section class="certificates-section" id="profile">
+        <div class="section-intro">
+          <p class="eyebrow">Achievement</p>
+          <h2>Earn certificates and badges for your progress.</h2>
+        </div>
+        <div class="achievement-grid">
+          <article class="achievement-card">
+            <span class="badge-circle">🥇</span>
+            <h3>Course completion</h3>
+            <p>Complete your first language course and unlock a certificate.</p>
+          </article>
+          <article class="achievement-card">
+            <span class="badge-circle">🔥</span>
+            <h3>7-day streak</h3>
+            <p>Maintain your daily practice and claim bonus XP.</p>
+          </article>
+          <article class="achievement-card">
+            <span class="badge-circle">🚀</span>
+            <h3>Level up</h3>
+            <p>Reach level 10 and enjoy advanced lessons and challenges.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>NovaLingua © 2026</div>
+      <div>Designed for modern learners and premium language goals.</div>
+    </footer>
+  </div>
+
+  <div class="modal-overlay hidden" id="authModal">
+    <div class="modal-card">
+      <button class="close-btn" id="closeModal">×</button>
+      <div class="auth-tabs">
+        <button class="tab active" data-tab="login">Login</button>
+        <button class="tab" data-tab="signup">Sign Up</button>
+      </div>
+      <form id="authForm" class="auth-form" data-mode="login">
+        <label>
+          <span>Email</span>
+          <input type="email" name="email" placeholder="you@example.com" required />
+        </label>
+        <label>
+          <span>Password</span>
+          <input type="password" name="password" placeholder="Enter password" required minlength="6" />
+        </label>
+        <div class="form-row hidden" id="nameField">
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" placeholder="Your name" />
+          </label>
+        </div>
+        <button class="btn btn-primary" type="submit">Continue</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast hidden" id="toastMessage"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
